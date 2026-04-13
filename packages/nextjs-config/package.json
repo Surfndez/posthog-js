@@ -43,7 +43,7 @@
   "license": "MIT",
   "dependencies": {
     "@posthog/cli": "catalog:",
-    "semver": "^7.7.2",
+    "semver": "^7.7.4",
     "@posthog/core": "workspace:*",
     "@posthog/webpack-plugin": "workspace:*"
   },
@@ -56,10 +56,10 @@
     "@posthog-tooling/tsconfig-base": "workspace:*",
     "@rslib/core": "catalog:",
     "@types/node": "^22.15.23",
-    "@types/semver": "^7.7.0",
+    "@types/semver": "^7.7.1",
     "@types/jest": "catalog:",
     "jest": "catalog:",
-    "next": "^15.5.7",
+    "next": "^15.5.15",
     "ts-jest": "catalog:"
   },
   "peerDependencies": {
